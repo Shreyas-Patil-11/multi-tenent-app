@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="IssueTracker.API/IssueTracker.API.csproj" />
+  <Project Path="IssueTracker.Tests/IssueTracker.Tests.csproj" Id="f73344c8-d2ae-40f4-a576-fff52f35cf2f" />
+</Solution>
